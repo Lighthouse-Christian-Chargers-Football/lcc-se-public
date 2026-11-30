@@ -11,7 +11,11 @@
       "site": "Away",
       "time": "8:00 AM",
       "location": "Buffalo, MO",
-      "result": null,
+      "result": {
+        "visitor_score": 55,
+        "home_score": 14,
+        "outcome": "W"
+      },
       "venue": {
         "name": "",
         "address": "500 West Main Street, Buffalo, MO, 65622, US"
