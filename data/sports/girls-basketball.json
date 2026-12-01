@@ -30,7 +30,11 @@
       "site": "Away",
       "time": "7:15 PM",
       "location": "Morrisville, MO",
-      "result": null,
+      "result": {
+        "visitor_score": 43,
+        "home_score": 54,
+        "outcome": "L"
+      },
       "venue": {
         "name": "Marion C. Early High School",
         "address": "5305 South Main Avenue, Morrisville, MO, 65710, US"
@@ -53,25 +57,18 @@
     },
     {
       "id": "c0afb524-40ab-4e53-8a4c-f2f22a0adb15",
-      "start": "2026-12-03T08:00:00-06:00",
+      "start": "2026-12-03T18:20:00-06:00",
       "team": "High School BBall",
       "date": "Dec 3",
-      "opponent": "Morrisville High School",
-      "site": "Away",
-      "time": "8:00 AM",
-      "location": "",
-      "result": null
-    },
-    {
-      "id": "72d74bb3-368e-4d2c-874e-312e489339e1",
-      "start": "2026-12-04T08:00:00-06:00",
-      "team": "High School BBall",
-      "date": "Dec 4",
-      "opponent": "Morrisville High School",
-      "site": "Away",
-      "time": "8:00 AM",
-      "location": "",
-      "result": null
+      "opponent": "TBD",
+      "site": "Home",
+      "time": "6:20 PM",
+      "location": "Morrisville, MO",
+      "result": null,
+      "venue": {
+        "name": "Marion C. Early High School",
+        "address": "5305 South Main Avenue, Morrisville, MO, 65710, US"
+      }
     },
     {
       "id": "267e730e-c9b1-4429-8f9a-2a871f1858af",
@@ -86,12 +83,12 @@
     },
     {
       "id": "ac03bc1d-c7f0-4bf4-936b-4dedc5125e49",
-      "start": "2026-12-15T17:00:00-06:00",
+      "start": "2026-12-15T18:00:00-06:00",
       "team": "High School BBall",
       "date": "Dec 15",
       "opponent": "Lockwood High School",
       "site": "Home",
-      "time": "5:00 PM",
+      "time": "6:00 PM",
       "location": "Springfield, MO",
       "result": null,
       "venue": {
@@ -101,23 +98,27 @@
     },
     {
       "id": "0b37e926-722e-42ed-bdb8-8c87d737472b",
-      "start": "2026-12-17T17:00:00-06:00",
+      "start": "2026-12-17T18:00:00-06:00",
       "team": "High School BBall",
       "date": "Dec 17",
       "opponent": "Seneca High School",
       "site": "Home",
-      "time": "5:00 PM",
-      "location": "",
-      "result": null
+      "time": "6:00 PM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "Ashcroft Center",
+        "address": "1111 N Glenstone Ave, Springfield, MO, 65802-2125, US"
+      }
     },
     {
       "id": "abc5eaca-41e5-4e3c-9d55-194ab80c5aac",
-      "start": "2027-01-05T17:00:00-06:00",
+      "start": "2027-01-05T18:00:00-06:00",
       "team": "High School BBall",
       "date": "Jan 5",
       "opponent": "New Heights Christian Academy",
       "site": "Home",
-      "time": "5:00 PM",
+      "time": "6:00 PM",
       "location": "Springfield, MO",
       "result": null,
       "venue": {
@@ -127,12 +128,12 @@
     },
     {
       "id": "bcd1f2ae-3636-42d4-bbfd-5ec2db6e4d22",
-      "start": "2027-01-07T17:00:00-06:00",
+      "start": "2027-01-07T18:00:00-06:00",
       "team": "High School BBall",
       "date": "Jan 7",
       "opponent": "Clever High School",
       "site": "Home",
-      "time": "5:00 PM",
+      "time": "6:00 PM",
       "location": "Springfield, MO",
       "result": null,
       "venue": {
@@ -142,23 +143,23 @@
     },
     {
       "id": "918c2697-f7ee-496f-be53-743e7c694ca4",
-      "start": "2027-01-08T17:00:00-06:00",
+      "start": "2027-01-08T18:00:00-06:00",
       "team": "High School BBall",
       "date": "Jan 8",
       "opponent": "Miller High School",
       "site": "Home",
-      "time": "5:00 PM",
+      "time": "6:00 PM",
       "location": "",
       "result": null
     },
     {
       "id": "24cf4770-f026-462c-a284-5243fe07bddb",
-      "start": "2027-01-28T17:00:00-06:00",
+      "start": "2027-01-28T18:00:00-06:00",
       "team": "High School BBall",
       "date": "Jan 28",
       "opponent": "Monett High School",
       "site": "Home",
-      "time": "5:00 PM",
+      "time": "6:00 PM",
       "location": "Republic, MO",
       "result": null,
       "venue": {
@@ -168,12 +169,12 @@
     },
     {
       "id": "1860903b-5ed3-46b1-9712-b92bfe98419f",
-      "start": "2027-02-09T18:00:00-06:00",
+      "start": "2027-02-09T17:30:00-06:00",
       "team": "High School BBall",
       "date": "Feb 9",
       "opponent": "Halfway High School",
       "site": "Home",
-      "time": "6:00 PM",
+      "time": "5:30 PM",
       "location": "Republic, MO",
       "result": null,
       "venue": {
@@ -209,12 +210,12 @@
     },
     {
       "id": "b1ad377d-b9ac-447b-be8f-338426e72be7",
-      "start": "2027-02-25T05:00:00-06:00",
+      "start": "2027-02-25T17:30:00-06:00",
       "team": "High School BBall",
       "date": "Feb 25",
       "opponent": "Central High School",
       "site": "Away",
-      "time": "5:00 AM",
+      "time": "5:30 PM",
       "location": "Springfield, MO",
       "result": null,
       "venue": {

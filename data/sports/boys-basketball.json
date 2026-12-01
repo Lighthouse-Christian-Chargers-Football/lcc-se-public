@@ -79,12 +79,12 @@
     },
     {
       "id": "5cedd3ec-35bb-466c-b686-0db9ba1facbc",
-      "start": "2026-12-03",
+      "start": "2026-12-03T17:30:00-06:00",
       "team": "High School BBall",
       "date": "Dec 3",
-      "opponent": "TBD",
-      "site": "Home",
-      "time": "TBD",
+      "opponent": "Mac JV",
+      "site": "Away",
+      "time": "5:30 PM",
       "location": "Diamond, MO",
       "result": null,
       "venue": {
