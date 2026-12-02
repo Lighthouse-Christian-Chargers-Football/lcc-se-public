@@ -348,21 +348,6 @@
       }
     },
     {
-      "id": "c25f9a10-13e2-4cc3-b437-41b5fc4857e1",
-      "start": "2026-12-04T18:20:00-06:00",
-      "team": "for Bball",
-      "date": "Dec 4",
-      "opponent": "Morrisville Tournament - VG",
-      "site": "Away",
-      "time": "6:20 PM",
-      "location": "Morrisville, MO",
-      "result": null,
-      "venue": {
-        "name": "Marion C. Early High School",
-        "address": "5305 South Main Avenue, Morrisville, MO, 65710, US"
-      }
-    },
-    {
       "id": "1a4e894f-f53f-4bb5-9f66-a653378d0401",
       "start": "2026-12-05T18:00:00-06:00",
       "team": "for Bball",
@@ -667,19 +652,15 @@
       "result": null
     },
     {
-      "id": "3c6881d4-1ad0-4707-8688-985324ab5d1b",
+      "id": "05c9109a-a48b-4217-96e6-38d1eb2fb8ff",
       "start": "2027-02-02T17:00:00-06:00",
       "team": "for Bball",
       "date": "Feb 2",
-      "opponent": "Mercy Warrior Tournament",
+      "opponent": "New Height Tournament",
       "site": "Away",
       "time": "5:00 PM",
-      "location": "Joplin, MO",
-      "result": null,
-      "venue": {
-        "name": "McAuley Catholic High School",
-        "address": "930 South Pearl Avenue, Joplin, MO, 64801, US"
-      }
+      "location": "",
+      "result": null
     },
     {
       "id": "05c9109a-a48b-4217-96e6-38d1eb2fb8ff",
