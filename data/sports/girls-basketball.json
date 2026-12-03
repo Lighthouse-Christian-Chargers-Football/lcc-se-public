@@ -60,7 +60,7 @@
       "start": "2026-12-03T18:20:00-06:00",
       "team": "High School BBall",
       "date": "Dec 3",
-      "opponent": "TBD",
+      "opponent": "Bolivar High School",
       "site": "Home",
       "time": "6:20 PM",
       "location": "Morrisville, MO",
@@ -80,6 +80,51 @@
       "time": "8:00 AM",
       "location": "",
       "result": null
+    },
+    {
+      "id": "b254052a-ba65-470f-b54d-f1d1f57efdb8",
+      "start": "2026-12-05T12:45:00-06:00",
+      "team": "JH/6th 12U BBall",
+      "date": "Dec 5",
+      "opponent": "MO Flight",
+      "site": "Away",
+      "time": "12:45 PM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "The Fieldhouse Sportscenter",
+        "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
+      }
+    },
+    {
+      "id": "0a115793-1dca-4496-a31b-1eb1d3fc67e6",
+      "start": "2026-12-05T14:15:00-06:00",
+      "team": "JH/6th 12U BBall",
+      "date": "Dec 5",
+      "opponent": "Tom Barr",
+      "site": "Away",
+      "time": "2:15 PM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "The Fieldhouse Sportscenter",
+        "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
+      }
+    },
+    {
+      "id": "c3d09fbd-3c84-481b-90c0-f2bc829933c2",
+      "start": "2026-12-05T16:20:00-06:00",
+      "team": "JH/6th 12U BBall",
+      "date": "Dec 5",
+      "opponent": "Lady Knights",
+      "site": "Home",
+      "time": "4:20 PM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "The Fieldhouse Sportscenter",
+        "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
+      }
     },
     {
       "id": "ac03bc1d-c7f0-4bf4-936b-4dedc5125e49",
