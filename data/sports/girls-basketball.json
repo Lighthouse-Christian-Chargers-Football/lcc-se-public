@@ -71,17 +71,6 @@
       }
     },
     {
-      "id": "267e730e-c9b1-4429-8f9a-2a871f1858af",
-      "start": "2026-12-05T08:00:00-06:00",
-      "team": "High School BBall",
-      "date": "Dec 5",
-      "opponent": "Morrisville High School",
-      "site": "Away",
-      "time": "8:00 AM",
-      "location": "",
-      "result": null
-    },
-    {
       "id": "b254052a-ba65-470f-b54d-f1d1f57efdb8",
       "start": "2026-12-05T12:45:00-06:00",
       "team": "JH/6th 12U BBall",
@@ -94,6 +83,21 @@
       "venue": {
         "name": "The Fieldhouse Sportscenter",
         "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
+      }
+    },
+    {
+      "id": "267e730e-c9b1-4429-8f9a-2a871f1858af",
+      "start": "2026-12-05T13:30:00-06:00",
+      "team": "High School BBall",
+      "date": "Dec 5",
+      "opponent": "Morrisville High School",
+      "site": "Away",
+      "time": "1:30 PM",
+      "location": "Morrisville, MO",
+      "result": null,
+      "venue": {
+        "name": "Marion C. Early High School",
+        "address": "5305 South Main Avenue, Morrisville, MO, 65710, US"
       }
     },
     {
