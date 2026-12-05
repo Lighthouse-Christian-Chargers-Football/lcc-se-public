@@ -543,6 +543,21 @@
       }
     },
     {
+      "id": "ebcec8bb-46b5-4693-9e6a-48a9a0bf1912",
+      "start": "2027-01-25T18:00:00-06:00",
+      "team": "Junior High BBall",
+      "date": "Jan 25",
+      "opponent": "Joel E Barber",
+      "site": "Away",
+      "time": "6:00 PM",
+      "location": "Lebanon, MO",
+      "result": null,
+      "venue": {
+        "name": "Joel E Barber School / Laclede County C5 School District",
+        "address": "16050 State Highway KK, Lebanon, MO, 65536, US"
+      }
+    },
+    {
       "id": "808fd349-6b33-4dc3-b768-97dc6134f761",
       "start": "2027-01-29T18:00:00-06:00",
       "team": "High School BBall",
