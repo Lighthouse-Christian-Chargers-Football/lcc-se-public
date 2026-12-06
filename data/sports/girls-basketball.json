@@ -64,7 +64,11 @@
       "site": "Home",
       "time": "6:20 PM",
       "location": "Morrisville, MO",
-      "result": null,
+      "result": {
+        "visitor_score": 49,
+        "home_score": 52,
+        "outcome": "W"
+      },
       "venue": {
         "name": "Marion C. Early High School",
         "address": "5305 South Main Avenue, Morrisville, MO, 65710, US"
@@ -94,7 +98,11 @@
       "site": "Away",
       "time": "1:30 PM",
       "location": "Morrisville, MO",
-      "result": null,
+      "result": {
+        "visitor_score": 46,
+        "home_score": 30,
+        "outcome": "W"
+      },
       "venue": {
         "name": "Marion C. Early High School",
         "address": "5305 South Main Avenue, Morrisville, MO, 65710, US"
@@ -128,6 +136,21 @@
       "venue": {
         "name": "The Fieldhouse Sportscenter",
         "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
+      }
+    },
+    {
+      "id": "293a3c20-3556-4872-a5a1-9364be6695a4",
+      "start": "2026-12-07T17:30:00-06:00",
+      "team": "JH/6th 12U BBall",
+      "date": "Dec 7",
+      "opponent": "Clever",
+      "site": "Away",
+      "time": "5:30 PM",
+      "location": "Clever, MO",
+      "result": null,
+      "venue": {
+        "name": "Clever High School",
+        "address": "6800 W Veterans Blvd, Clever, MO, 65631, US"
       }
     },
     {

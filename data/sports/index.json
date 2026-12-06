@@ -11,11 +11,6 @@
       "file": "cheer.json"
     },
     {
-      "sport": "Football",
-      "slug": "football",
-      "file": "football.json"
-    },
-    {
       "sport": "Girls Basketball",
       "slug": "girls-basketball",
       "file": "girls-basketball.json"
