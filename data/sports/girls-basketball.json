@@ -225,6 +225,21 @@
       "result": null
     },
     {
+      "id": "e06d3c2c-1ae0-48bb-b885-b8d960a33915",
+      "start": "2027-01-25T17:30:00-06:00",
+      "team": "High School BBall",
+      "date": "Jan 25",
+      "opponent": "Branson JV",
+      "site": "Away",
+      "time": "5:30 PM",
+      "location": "Branson, MO",
+      "result": null,
+      "venue": {
+        "name": "Branson High School",
+        "address": "935 Buchanan Road, Branson, MO, 65616, US"
+      }
+    },
+    {
       "id": "24cf4770-f026-462c-a284-5243fe07bddb",
       "start": "2027-01-28T18:00:00-06:00",
       "team": "High School BBall",
