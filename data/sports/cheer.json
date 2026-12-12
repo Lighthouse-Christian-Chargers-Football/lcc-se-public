@@ -78,13 +78,28 @@
       }
     },
     {
-      "id": "c5e8c2d9-a626-4383-8407-2c27d77efb7a",
-      "start": "2026-12-12T08:00:00-06:00",
+      "id": "25e2992c-60f4-46af-9f3b-9e80e3d08ad5",
+      "start": "2026-12-12T10:45:00-06:00",
       "team": "for Bball",
       "date": "Dec 12",
       "opponent": "Winter Slam Tournament",
-      "site": "Away",
-      "time": "8:00 AM",
+      "site": "Home",
+      "time": "10:45 AM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "The Fieldhouse Sportscenter",
+        "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
+      }
+    },
+    {
+      "id": "c5e8c2d9-a626-4383-8407-2c27d77efb7a",
+      "start": "2026-12-12T13:45:00-06:00",
+      "team": "for Bball",
+      "date": "Dec 12",
+      "opponent": "Winter Slam Tournament",
+      "site": "Home",
+      "time": "1:45 PM",
       "location": "Springfield, MO",
       "result": null,
       "venue": {
