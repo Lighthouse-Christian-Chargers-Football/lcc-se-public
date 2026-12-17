@@ -130,8 +130,12 @@
       "opponent": "Seneca ",
       "site": "Home",
       "time": "6:00 PM",
-      "location": "",
-      "result": null
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "Ashcroft Center",
+        "address": "1111 N Glenstone Ave, Springfield, MO, 65802-2125, US"
+      }
     },
     {
       "id": "2726dfcc-5c5e-4b79-b535-e7ac3a400f88",
