@@ -41,21 +41,6 @@
       }
     },
     {
-      "id": "e82e15e8-2991-41ba-8898-b99e477d0cf4",
-      "start": "2026-12-01T17:00:00-06:00",
-      "team": "JH/6th 12U BBall",
-      "date": "Dec 1",
-      "opponent": "TBD",
-      "site": "Away",
-      "time": "5:00 PM",
-      "location": "Forsyth, MO",
-      "result": null,
-      "venue": {
-        "name": "Forsyth High School",
-        "address": "178 Panther Street, Forsyth, MO, 65653, US"
-      }
-    },
-    {
       "id": "c0afb524-40ab-4e53-8a4c-f2f22a0adb15",
       "start": "2026-12-03T18:20:00-06:00",
       "team": "High School BBall",
@@ -75,21 +60,6 @@
       }
     },
     {
-      "id": "b254052a-ba65-470f-b54d-f1d1f57efdb8",
-      "start": "2026-12-05T12:45:00-06:00",
-      "team": "JH/6th 12U BBall",
-      "date": "Dec 5",
-      "opponent": "MO Flight",
-      "site": "Away",
-      "time": "12:45 PM",
-      "location": "Springfield, MO",
-      "result": null,
-      "venue": {
-        "name": "The Fieldhouse Sportscenter",
-        "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
-      }
-    },
-    {
       "id": "267e730e-c9b1-4429-8f9a-2a871f1858af",
       "start": "2026-12-05T13:30:00-06:00",
       "team": "High School BBall",
@@ -106,51 +76,6 @@
       "venue": {
         "name": "Marion C. Early High School",
         "address": "5305 South Main Avenue, Morrisville, MO, 65710, US"
-      }
-    },
-    {
-      "id": "0a115793-1dca-4496-a31b-1eb1d3fc67e6",
-      "start": "2026-12-05T14:15:00-06:00",
-      "team": "JH/6th 12U BBall",
-      "date": "Dec 5",
-      "opponent": "Tom Barr",
-      "site": "Away",
-      "time": "2:15 PM",
-      "location": "Springfield, MO",
-      "result": null,
-      "venue": {
-        "name": "The Fieldhouse Sportscenter",
-        "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
-      }
-    },
-    {
-      "id": "c3d09fbd-3c84-481b-90c0-f2bc829933c2",
-      "start": "2026-12-05T16:20:00-06:00",
-      "team": "JH/6th 12U BBall",
-      "date": "Dec 5",
-      "opponent": "Lady Knights",
-      "site": "Home",
-      "time": "4:20 PM",
-      "location": "Springfield, MO",
-      "result": null,
-      "venue": {
-        "name": "The Fieldhouse Sportscenter",
-        "address": "2235 W. Kingsley St., Springfield, MO, 65807, US"
-      }
-    },
-    {
-      "id": "293a3c20-3556-4872-a5a1-9364be6695a4",
-      "start": "2026-12-07T17:30:00-06:00",
-      "team": "JH/6th 12U BBall",
-      "date": "Dec 7",
-      "opponent": "Clever",
-      "site": "Away",
-      "time": "5:30 PM",
-      "location": "Clever, MO",
-      "result": null,
-      "venue": {
-        "name": "Clever High School",
-        "address": "6800 W Veterans Blvd, Clever, MO, 65631, US"
       }
     },
     {
