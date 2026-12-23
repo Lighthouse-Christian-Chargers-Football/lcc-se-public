@@ -139,25 +139,33 @@
     },
     {
       "id": "2726dfcc-5c5e-4b79-b535-e7ac3a400f88",
-      "start": "2026-12-28T16:00:00-06:00",
+      "start": "2026-12-28T11:00:00-06:00",
       "team": "for Bball",
       "date": "Dec 28",
       "opponent": "Pink & White Tournament",
       "site": "Away",
-      "time": "4:00 PM",
-      "location": "",
-      "result": null
+      "time": "11:00 AM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "O'Reilly Family Event Center",
+        "address": "900 N Benton Ave, Springfield, MO, 65802, US"
+      }
     },
     {
       "id": "3dd23003-4c14-4976-b9bb-18f6ea9eeb96",
-      "start": "2026-12-29T16:00:00-06:00",
+      "start": "2026-12-29T15:30:00-06:00",
       "team": "for Bball",
       "date": "Dec 29",
       "opponent": "Pink & White Tournament",
       "site": "Away",
-      "time": "4:00 PM",
-      "location": "",
-      "result": null
+      "time": "3:30 PM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "O'Reilly Family Event Center",
+        "address": "900 N Benton Ave, Springfield, MO, 65802, US"
+      }
     },
     {
       "id": "fcb93429-7a77-4933-ac92-6537abe73b62",
@@ -375,17 +383,6 @@
       "result": null
     },
     {
-      "id": "05c9109a-a48b-4217-96e6-38d1eb2fb8ff",
-      "start": "2027-02-02T17:00:00-06:00",
-      "team": "for Bball",
-      "date": "Feb 2",
-      "opponent": "New Height Tournament",
-      "site": "Away",
-      "time": "5:00 PM",
-      "location": "",
-      "result": null
-    },
-    {
       "id": "3c6881d4-1ad0-4707-8688-985324ab5d1b",
       "start": "2027-02-02T17:00:00-06:00",
       "team": "for Bball",
@@ -399,6 +396,17 @@
         "name": "McAuley Catholic High School",
         "address": "930 South Pearl Avenue, Joplin, MO, 64801, US"
       }
+    },
+    {
+      "id": "05c9109a-a48b-4217-96e6-38d1eb2fb8ff",
+      "start": "2027-02-02T17:00:00-06:00",
+      "team": "for Bball",
+      "date": "Feb 2",
+      "opponent": "New Height Tournament",
+      "site": "Away",
+      "time": "5:00 PM",
+      "location": "",
+      "result": null
     },
     {
       "id": "8c2085a3-5a89-4abe-871a-519e445f9616",
