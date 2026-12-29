@@ -161,6 +161,21 @@
       }
     },
     {
+      "id": "67ae3d5d-9e7f-4415-a66b-4c7df29c73d0",
+      "start": "2026-12-29T15:30:00-06:00",
+      "team": "High School BBall",
+      "date": "Dec 29",
+      "opponent": "Parkview",
+      "site": "Away",
+      "time": "3:30 PM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "Weiser Gym",
+        "address": "Drury Ln, Springfield, MO, 65802, US"
+      }
+    },
+    {
       "id": "abc5eaca-41e5-4e3c-9d55-194ab80c5aac",
       "start": "2027-01-05T18:00:00-06:00",
       "team": "High School BBall",
