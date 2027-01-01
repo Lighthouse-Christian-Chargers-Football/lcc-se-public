@@ -191,25 +191,18 @@
     },
     {
       "id": "584cb323-43d3-4197-88ea-65395dc836bf",
-      "start": "2027-01-05T18:00:00-06:00",
+      "start": "2027-01-05T18:30:00-06:00",
       "team": "for Bball",
       "date": "Jan 5",
       "opponent": "New Heights",
       "site": "Home",
-      "time": "6:00 PM",
-      "location": "",
-      "result": null
-    },
-    {
-      "id": "1f1fe285-9f4f-4e40-8009-a1786778a7e3",
-      "start": "2027-01-07T18:00:00-06:00",
-      "team": "for Bball",
-      "date": "Jan 7",
-      "opponent": "Clever - VG",
-      "site": "Home",
-      "time": "6:00 PM",
-      "location": "",
-      "result": null
+      "time": "6:30 PM",
+      "location": "Springfield, MO",
+      "result": null,
+      "venue": {
+        "name": "Ashcroft Center",
+        "address": "1111 N Glenstone Ave, Springfield, MO, 65802-2125, US"
+      }
     },
     {
       "id": "413a0067-bbab-4cf0-9d1e-128d62a97a63",
@@ -383,17 +376,6 @@
       "result": null
     },
     {
-      "id": "05c9109a-a48b-4217-96e6-38d1eb2fb8ff",
-      "start": "2027-02-02T17:00:00-06:00",
-      "team": "for Bball",
-      "date": "Feb 2",
-      "opponent": "New Height Tournament",
-      "site": "Away",
-      "time": "5:00 PM",
-      "location": "",
-      "result": null
-    },
-    {
       "id": "3c6881d4-1ad0-4707-8688-985324ab5d1b",
       "start": "2027-02-02T17:00:00-06:00",
       "team": "for Bball",
@@ -407,6 +389,17 @@
         "name": "McAuley Catholic High School",
         "address": "930 South Pearl Avenue, Joplin, MO, 64801, US"
       }
+    },
+    {
+      "id": "05c9109a-a48b-4217-96e6-38d1eb2fb8ff",
+      "start": "2027-02-02T17:00:00-06:00",
+      "team": "for Bball",
+      "date": "Feb 2",
+      "opponent": "New Height Tournament",
+      "site": "Away",
+      "time": "5:00 PM",
+      "location": "",
+      "result": null
     },
     {
       "id": "8c2085a3-5a89-4abe-871a-519e445f9616",
